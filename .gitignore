@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# VSCode
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+.settings.py
+
+# Data files
+*.json
+!garmin_sql_schema.sql
+!README.md
+
+# Logs
+*.log
+
+# Misc
+*.bak
+*.swp
+*.tmp

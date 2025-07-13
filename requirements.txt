@@ -1,0 +1,5 @@
+garminconnect
+myfitnesspal
+requests
+beautifulsoup4
+garth
