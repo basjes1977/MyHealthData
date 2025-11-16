@@ -8,14 +8,46 @@ __pycache__/
 *.egg-info/
 .eggs/
 *.egg
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+MANIFEST
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
 
 # Virtual environments
 .venv/
 venv/
 ENV/
 
-# VSCode
+# IDE
 .vscode/
+.idea/
+*.swp
+*.swo
+*~
 
 # Jupyter
 .ipynb_checkpoints/
@@ -26,11 +58,27 @@ Thumbs.db
 
 # Sensitive files
 .settings.py
+.env
+*.env
+!.env.example
 
 # Data files
 *.json
 !garmin_sql_schema.sql
 !README.md
+!package.json
+!package-lock.json
+
+# Database
+*.db
+*.sqlite
+*.sql.backup
+
+# Import checkpoints
+.import_checkpoint.json
+
+# Garmin tokens and cache
+garminconnect/
 
 # Logs
 *.log
